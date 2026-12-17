@@ -533,15 +533,23 @@ function statsCard(stats) {
 }
 
 // Badge per certificate, as issued by Microsoft Learn and Credly. Tested in
-// order, so the GitHub titles resolve before the Microsoft tiers. A cert with
-// no badge (LFS458 is a course, Anthropic issues none) gets its issuer's mark.
+// order: the Linux Foundation and GitHub titles resolve before the Microsoft
+// tiers, since "KCSA: ... Security Associate" would match /associate/. CKAD and
+// KCNA have no cert yet; their badges wait here so a new tile is right at once.
+// A cert with no badge (LFS458 is a course, Anthropic issues none) gets its
+// issuer's mark.
 const BADGES = [
+  [/kubestronaut/i, "kubestronaut"],
+  [/\bCKA\b/, "cka"],
+  [/\bCKAD\b/, "ckad"],
+  [/\bCKS\b/, "cks"],
+  [/\bKCSA\b/, "kcsa"],
+  [/\bKCNA\b/, "kcna"],
   [/advanced security/i, "github-advanced-security"],
   [/copilot/i, "github-copilot"],
   [/github actions/i, "github-actions"],
   [/expert/i, "microsoft-certified-expert-badge"],
   [/associate/i, "microsoft-certified-associate-badge"],
-  [/\bCKA\b/, "cka"],
   [/\baws\b/i, "aws-ccp"],
 ];
 const badgeFor = (title) => BADGES.find(([re]) => re.test(title))?.[1] ?? null;
