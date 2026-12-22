@@ -7,7 +7,7 @@
 
 <p>
 <a href="https://nordbye.it"><img alt="nordbye.it" src="https://raw.githubusercontent.com/mortennordbye/mortennordbye/output/nav-site.svg" height="30" /></a>
-<a href="https://blog.nordbye.it"><img alt="blog.nordbye.it" src="https://raw.githubusercontent.com/mortennordbye/mortennordbye/output/nav-blog.svg" height="30" /></a>
+<a href="https://nordbye.it/blog/"><img alt="nordbye.it/blog" src="https://raw.githubusercontent.com/mortennordbye/mortennordbye/output/nav-blog.svg" height="30" /></a>
 <a href="https://github.com/mortennordbye/Homelab"><img alt="Homelab repo" src="https://raw.githubusercontent.com/mortennordbye/mortennordbye/output/nav-repo.svg" height="30" /></a>
 <a href="https://www.linkedin.com/in/morten-victor-nordbye"><img alt="LinkedIn" src="https://raw.githubusercontent.com/mortennordbye/mortennordbye/output/nav-linkedin.svg" height="30" /></a>
 <a href="mailto:morten@nordbye.it"><img alt="Email" src="https://raw.githubusercontent.com/mortennordbye/mortennordbye/output/nav-email.svg" height="30" /></a>
@@ -15,6 +15,6 @@
 
 I build and run automated, secure infrastructure for regulated industries. The work is Azure platforms, Kubernetes on AKS and on-prem Talos, GitOps with ArgoCD, and Terraform-based CI/CD. I'm a Senior Platform Engineer at Nimtech. Before that, at Orange Business, I took over architect responsibility on a betting-platform Azure migration and moved roughly 30 microservices onto AKS.
 
-Off the clock I run a six-node Talos Kubernetes cluster at home, reconciled from Git. Nothing on this page is hand-maintained. The cards below regenerate on a schedule from my portfolio API at nordbye.it, which is the source of truth for my profile, so the cluster status, GitHub stats, and latest posts from blog.nordbye.it stay current on their own.
+Off the clock I run a six-node Talos Kubernetes cluster at home, reconciled from Git. Nothing on this page is hand-maintained. The cards below regenerate on a schedule from my portfolio API at nordbye.it, which is the source of truth for my profile, so the cluster status, GitHub stats, and latest posts from nordbye.it/blog stay current on their own.
 
 <!-- panel -->

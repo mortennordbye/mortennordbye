@@ -235,7 +235,7 @@ const PAPER = `<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
 // <a> in the README, so every badge keeps its own href.
 const NAV = [
   ["nordbye.it", "nav-site"],
-  ["blog.nordbye.it", "nav-blog"],
+  ["nordbye.it/blog", "nav-blog"],
   ["Homelab repo", "nav-repo"],
   ["LinkedIn", "nav-linkedin"],
   ["Email", "nav-email"],
@@ -441,12 +441,12 @@ async function blogCard(blog) {
   const cols = 3, pad = 40, gap = 16, pw = (W - 2 * pad - (cols - 1) * gap) / cols, mat = 10;
   const imgW = pw - mat * 2, imgH = Math.round(imgW * 630 / 1200), printH = mat + imgH + 104;
 
-  groupHead("blog", "latest from the blog", "blog.nordbye.it", { href: "https://blog.nordbye.it", alt: "Latest from blog.nordbye.it" });
+  groupHead("blog", "latest from the blog", "nordbye.it/blog", { href: "https://nordbye.it/blog/", alt: "Latest from nordbye.it/blog" });
   for (let i = 0; i < cols; i++) {
     const p = posts[i];
     const lx = i === 0 ? pad : gap / 2, w = lx + pw + (i === cols - 1 ? pad : gap / 2);
     const edges = { l: i === 0, r: i === cols - 1 };
-    if (!p) { part(`blog-${i + 1}`, w, printH + 36, "", { ...edges, href: "https://blog.nordbye.it" }); continue; }
+    if (!p) { part(`blog-${i + 1}`, w, printH + 36, "", { ...edges, href: "https://nordbye.it/blog/" }); continue; }
     const date = p.publishedAt ? new Date(p.publishedAt).toISOString().slice(0, 10) : "";
     const cover = covers[i]
       ? `<image x="${mat}" y="${mat}" width="${imgW}" height="${imgH}" preserveAspectRatio="xMidYMid slice" clip-path="url(#corner)" href="${covers[i]}"/>`
@@ -462,7 +462,7 @@ async function blogCard(blog) {
       ${lines}
       ${tspan(mat, printH - 14, date, { size: 10.5, fill: T.ink3, font: MONO, spacing: 0.8 })}
     </g>`, {
-      ...edges, href: p.url ?? "https://blog.nordbye.it", alt: p.title, delay: 120 + i * 120,
+      ...edges, href: p.url ?? "https://nordbye.it/blog/", alt: p.title, delay: 120 + i * 120,
       defs: `${PAPER}<clipPath id="corner"><rect x="${mat}" y="${mat}" width="${imgW}" height="${imgH}" rx="4"/></clipPath>`,
     });
   }
@@ -826,7 +826,7 @@ function lighthouseCard(lh) {
     ? lh.sites
     : lh?.performance != null
       ? [lh]
-      : [{ url: "https://nordbye.it/" }, { url: "https://blog.nordbye.it/" }];
+      : [{ url: "https://nordbye.it/" }];
 
   const cols = [
     ["Performance", "performance"],
